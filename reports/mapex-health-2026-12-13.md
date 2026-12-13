@@ -1,0 +1,56 @@
+# Jira MapEx Project Health Check Report - 2026-12-13
+
+_Generated on 2026-12-13 by automated GitHub Actions workflow._
+
+
+## 1. Top 5 Urgent Tickets
+
+- **MAPEX-14142** (High) — Apply conditional restriction as per the evidence [66d overdue]
+- **MAPEX-14254** (High) — CC rule id 60282 Analysis traffic Sign (ON39) [58d overdue]
+- **MAPEX-14086** (High) — [LMW] GBL Brunnels — FRA: #2915 Col de l'Iseran North/South (Directions) [54d overdue]
+- **MAPEX-14084** (High) — [LMW] GBL Brunnels — FRA: #3430 Col de l'Iseran South/North (Directions) [54d overdue]
+- **MAPEX-14432** (High) — ASF vs real world metrics alignment review [51d overdue]
+
+
+## 2. Rejected / Disputed Tickets
+
+Tickets listed below are automated rule-based candidates requiring human validation — they are not AI verdicts or confirmed rejections. Detection flags tickets based on objective rules: current resolution Rejected, Incomplete resolution, reopening history, dissatisfaction keywords in comments, or any non-excluded comment posted by the reporter after closure when resolution is Done. Because the post-closure rule flags any reporter activity after resolution regardless of sentiment, informational, administrative, or polite follow-up comments can be false positives.
+
+**Classification legend (report-only tags, not Jira or Confluence labels):**
+- **[REJECTED]** — the ticket's current Jira resolution is recorded as Rejected. This reflects a resolution value set in Jira, not a completed human validation of the dispute.
+- **[POTENTIAL DISPUTE]** — flagged only by other automated signals (Incomplete resolution, reopening, dissatisfaction keywords, or reporter post-closure comment); requires human validation.
+- When a Rejected-resolution ticket also matches other signals, **[REJECTED]** takes precedence and the single row keeps all evidence.
+
+**Manual Review Instructions (Confluence Editor):**
+The validation columns below are plain editable table cells (not interactive dropdowns). A team member with Confluence page edit permissions should edit this page to record manual reviews:
+- Change **Manual Validation** to **Confirmed dispute**, **False positive**, or leave as **Pending review**.
+- In **Validation Notes**, record the reason/evidence supporting the decision, reviewer name, and review date (e.g., `False positive: informational DB update note | J. Doe, 2026-10-14`).
+- _Note:_ Manual edits in Confluence are for team visibility and auditability only; they do not feed back into future automated detection runs.
+
+| Key | Classification | Summary | Status | Resolution | Reporter | Assignee | Signal | Evidence | Severity | Manual Validation | Validation Notes |
+|-----|----------------|---------|--------|------------|----------|----------|--------|----------|----------|-------------------|------------------|
+| MAPEX-15122 | [POTENTIAL DISPUTE] | ADI Review - ESP (Spain) | Closed | Done | Michał Smagur | Diego Carreira Fernández | Dissatisfaction keyword in comment | Comment by Michal Kazmierski: "Hi    Proposed changes below: Next 1: This needs to be made more specific: what kind of roads these are and how to recog…" | High | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15103 | [POTENTIAL DISPUTE] | ADI Review - FRA (France) | Closed | Done | Michał Smagur | Laurent Di Marzo | Dissatisfaction keyword in comment | Comment by Adam Sidor: "Hello , I’m reviewing recent changes to FRA ADI and have some questions/proposals of changes. One of the Monaco’s preset…" | High | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15664 | [POTENTIAL DISPUTE] | Support required to validate IM-80812 \| USA | Closed | Done | Raghavendrarao R | Andy Palmer | Dissatisfaction keyword in comment | Comment by Raghavendrarao R: "We restored all 3 places. in above comment “00005547-3200-3c00-0000-00005997aae1.” Sunnyside, GA is not disturbed but…" | High | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15124 | [POTENTIAL DISPUTE] | ADI Review - CHE (Switzerland) | In Progress | — | Michał Smagur | Friedrich Schneider | Reopened after closure | Status WAS Closed, now reopened | Medium | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15123 | [POTENTIAL DISPUTE] | ADI Review - SWE (Sweden) | In Progress | — | Michał Smagur | Kristian Georg Klem | Reopened after closure | Status WAS Closed, now reopened | Medium | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15116 | [POTENTIAL DISPUTE] | ADI Review - NOR (Norway) | In Progress | — | Michał Smagur | Kristian Georg Klem | Reopened after closure | Status WAS Closed, now reopened | Medium | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15113 | [POTENTIAL DISPUTE] | ADI Review - LUX (Luxembourg) | In Progress | — | Michał Smagur | Dana Stepitova | Reopened after closure | Status WAS Closed, now reopened | Medium | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15107 | [POTENTIAL DISPUTE] | ADI Review - ISL (Iceland) | In Progress | — | Michał Smagur | Kristian Georg Klem | Reopened after closure | Status WAS Closed, now reopened | Medium | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15104 | [POTENTIAL DISPUTE] | ADI Review - DEU (Germany) | In Progress | — | Michał Smagur | Tanja Zwingelberg | Reopened after closure | Status WAS Closed, now reopened | Medium | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15102 | [POTENTIAL DISPUTE] | ADI Review - FIN (Finland) | In Progress | — | Michał Smagur | Kristian Georg Klem | Reopened after closure | Status WAS Closed, now reopened | Medium | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15100 | [POTENTIAL DISPUTE] | ADI Review - DNK (Denmark) | In Progress | — | Michał Smagur | Kristian Georg Klem | Reopened after closure | Status WAS Closed, now reopened | Medium | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15094 | [POTENTIAL DISPUTE] | ADI Review - AUT (Austria) | In Progress | — | Michał Smagur | Friedrich Schneider | Reopened after closure | Status WAS Closed, now reopened | Medium | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15132 | [POTENTIAL DISPUTE] | ADI Review - GIB (Gibraltar) | In Progress | — | Michał Smagur | Dana Stepitova | Reopened after closure | Status WAS Closed, now reopened | Medium | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15836 | [POTENTIAL DISPUTE] | Need more source support to update Swedish name in City Center and in admin area (country FIN) | Closed | Done | Amol Dhage | Kristian Georg Klem | Reporter commented after closure | Reporter comment after resolution: "Hello  , Thank you for your help, now we are able to add source file in QGIS. As per Teams communication and cross verif…" | Low | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15809 | [POTENTIAL DISPUTE] | Conditional restriction needs to be added for cars only | Closed | Done | Parul Mittal | Peter LeGras | Reporter commented after closure | Reporter comment after resolution: "Hi    As per your input, we have applied the  Bus Only  restriction on the red-highlighted segment shown in the snapshot…" | Low | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15729 | [POTENTIAL DISPUTE] | Request for revalidation of Toll information and Express way | Closed | Done | Sonal Hardikar | Friedrich Schneider | Reporter commented after closure | Reporter comment after resolution: "Thank you for the feedback and revalidation.…" | Low | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15628 | [POTENTIAL DISPUTE] | CRI: San José capital not findable as city in search since Orbis 26360.000 (NDS V17) — CRI | Closed | Done | Pericles Pompermayer Gumerato | Maximiliano Jaida Santander | Reporter commented after closure | Reporter comment after resolution: ", could you tell us on IM-77416 whether giving San José canton the city role in search conflicts with local usage, and w…" | Low | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15731 | [POTENTIAL DISPUTE] | IM-80787 UMI - Request to Verify Service Subcategory for Important Tourist Attraction POIs \| UMI | Closed | Done | Amrapali Shirsat | Thomas Byker | Reporter commented after closure | Reporter comment after resolution: "Hi   , Thank you very much for the detailed verification, analysis, and confirmation. We will proceed with updating the…" | Low | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15715 | [POTENTIAL DISPUTE] | Required source for green space and water area | Closed | Done | Pallavi Ghodake | Ziad Abd Alhamed | Reporter commented after closure | Reporter comment after resolution: "Hi   ,    As per the feedback, a Mixed Green Area has been suggested. However, for Mixed Green Areas, we capture only th…" | Low | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15706 | [POTENTIAL DISPUTE] | Need feedback for RID 51391 for ITA Country | Closed | Done | Bandu Sathe | Alberto Saini | Reporter commented after closure | Reporter comment after resolution: "Hi   , Thanks for feedback and support. Issue has been resolved. Below APT and road element updated with SN “Via Anteo Z…" | Low | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15105 | [POTENTIAL DISPUTE] | ADI Review - GRC (Greece) | Closed | Done | Michał Smagur | Gennaro Pesce | Reporter commented after closure | Reporter comment after resolution: ", please update ADI as quickly as possible…" | Low | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15700 | [POTENTIAL DISPUTE] | Required source for green space and water area | Closed | Done | Gopika Pawar | Mukhtar Fakir | Reporter commented after closure | Reporter comment after resolution: "Hi    Please provide the answers for these locations as well. Sr.no Task ID XY Location 1 227933323 25.3831841, 51.54470…" | Low | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15559 | [POTENTIAL DISPUTE] | ARG – Verify one-way direction and conditional DTFR | Closed | Done | Ashwani Yadav | Pablo Schweitzer | Reporter commented after closure | Reporter comment after resolution: "We have added the public holiday in Fuzzy Time for the road segment from  -34.58469661, -58.39177679  to  -34.57503731,…" | Low | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15556 | [POTENTIAL DISPUTE] | BRA: Confirm one-way direction and provide source | Closed | Done | Ashwani Yadav | Leticia Borges | Reporter commented after closure | Reporter comment after resolution: "Hello   Thanks for feedback.  As per MAPEX-15556 feedback: Avenida Princesa Isabel (-22.96362,-43.17455) is marked as on…" | Low | Pending review | _(to be filled: reason, reviewer, date)_ |
+| MAPEX-15496 | [POTENTIAL DISPUTE] | ISL Orbis postal place attributes | Closed | Done | Raghavendrarao R | Kristian Georg Klem | Reporter commented after closure | Reporter comment after resolution: "Could you please provide “Postal Name” in is-Latn to update index_identity. Thank you, Raghavendrarao.R…" | Low | Pending review | _(to be filled: reason, reviewer, date)_ |
